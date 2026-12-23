@@ -1,0 +1,20 @@
+[
+  {
+      "id": "T-2001",
+          "channel": "email",
+              "subject": "not sure who to ask",
+                  "body": "My card was charged but I also never got the order, is that billing or shipping? Order ORD-31245. Also the tracking link 404s.",
+                      "order_id": "ORD-31245",
+                          "customer_tier": "standard",
+                              "age_hours": 5
+                                },
+                                  {
+                                      "id": "T-2002",
+                                          "channel": "chat",
+                                              "subject": "",
+                                                  "body": "",
+                                                      "order_id": "",
+                                                          "customer_tier": "premium",
+                                                              "age_hours": 1
+                                                                }
+                                                                ]
