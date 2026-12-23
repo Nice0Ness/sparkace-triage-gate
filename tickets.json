@@ -1,0 +1,11 @@
+[
+  {"id":"T-1001","channel":"email","subject":"Invoice 8899 charged twice","body":"I was billed twice for invoice 8899 on 12-18. Need one charge refunded.","order_id":"ORD-55219","customer_tier":"standard","age_hours":26},
+    {"id":"T-1002","channel":"chat","subject":"Where is my delivery","body":"My order has not arrived, tracking shows nothing for 4 days.","order_id":"ORD-77341","customer_tier":"premium","age_hours":9},
+      {"id":"T-1003","channel":"email","subject":"Reset my password","body":"I cannot log in, password reset email never arrives.","order_id":"","customer_tier":"standard","age_hours":3},
+        {"id":"T-1004","channel":"phone","subject":"URGENT wedding gift late","body":"It's a gift for a wedding on 12-24. Please please expedite order ORD-90012.","order_id":"ORD-90012","customer_tier":"standard","age_hours":40},
+          {"id":"T-1005","channel":"email","subject":"Wrong item sent","body":"I ordered a blue kettle (ORD-61884) and received a toaster. Return needed.","order_id":"ORD-61884","customer_tier":"standard","age_hours":31},
+            {"id":"T-1006","channel":"chat","subject":"change address plz","body":"hi my order ORD-40118 shipped to old address can you update it","order_id":"ORD-40118","customer_tier":"standard","age_hours":2},
+              {"id":"T-1007","channel":"email","subject":"Do you have gift wrap","body":"Just wondering if gift wrapping is available for order ORD-23811 before Christmas.","order_id":"ORD-23811","customer_tier":"standard","age_hours":12},
+                {"id":"T-1008","channel":"email","subject":"partial refund for missing screw kit","body":"Kit KIT-77 arrived missing the screw set. Order ORD-50399. Can you ship the missing part or refund it?","order_id":"ORD-50399","customer_tier":"standard","age_hours":20}
+                ]
+                
