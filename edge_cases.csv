@@ -1,0 +1,3 @@
+ticket_id,category,urgency,needs_order_lookup,suggested_action,confidence
+T-2001,billing,low,yes,Resolve the billing charge discrepancy for order ORD-31245 (card charged but no order) and verify billing records; also flag the 404 tracking link. low,high
+T-2002,unclear,medium,no,This ticket has a blank body and no order_id, so it cannot be categorized as a normal account or product issue; investigate the premium tier (age_hours=1) and confirm whether billing or delivery is involved before assigning urgency. medium,low
