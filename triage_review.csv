@@ -1,0 +1,9 @@
+ticket_id,category,urgency,needs_order_lookup,suggested_action,confidence
+T-1001,billing,high,yes,Request a refund for the double-charged invoice 8899; verify billing records and issue a charge reversal. high,high
+T-1002,delivery,medium,no,Investigate delivery status; contact customer support to confirm tracking and resolve the missing order ORD-77341. medium,medium
+T-1003,account,low,yes,Request password reset service; send a new reset email to the account owner and guide them through login. low,medium
+T-1004,product_issue,high,no,Expedite order ORD-90012 for the wedding gift; prioritize shipping and confirm delivery timeline with customer. high,high
+T-1005,product_issue,medium,no,Return the wrong item (blue kettle vs toaster) for order ORD-61884 and process a return/refund. medium,medium
+T-1006,account,low,no,Update customer address for order ORD-40118; confirm current shipping address with the account owner. low,medium
+T-1007,general_question,low,no,Check gift wrapping availability for order ORD-23811 before Christmas; confirm with the store if needed. low,medium
+T-1008,product_issue,medium,no,Resolve missing screw kit for order ORD-50399 by shipping the missing part or issuing a partial refund. medium,medium
